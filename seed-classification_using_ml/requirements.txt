@@ -1,0 +1,15 @@
+
+numpy
+opencv-python
+scikit-image
+scikit-learn
+pandas
+pyyaml
+tqdm
+matplotlib
+torch
+torchvision
+fastapi
+uvicorn
+onnxruntime
+streamlit

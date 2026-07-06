@@ -1,0 +1,40 @@
+What’s inside the ZIP?
+✅ Data Pipeline
+
+Auto-crop seeds using Lab b*
+
+Organized training dataset structure
+
+✅ ML Training
+
+ResNet18 classifier
+
+Augmentations
+
+Train/Val split
+
+Saves best.pt
+
+✅ ONNX
+
+Convert PyTorch → ONNX
+
+blazing fast inference
+
+CPU/GPU support
+
+✅ Streamlit UI
+
+User-friendly interface:
+
+Upload tray → auto-cropped
+
+Classify each seed
+
+Show probabilities
+
+Export CSV results
+
+✅ FastAPI
+
+REST API for backend integration.
